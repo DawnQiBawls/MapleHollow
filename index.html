@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#2e86c1">
+<title>Puddlecombe</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Puddlecombe">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="world"></canvas>
+<div id="ui">
+  <div id="hud-top">
+    <div id="lvl" class="pill" data-act="levelinfo"><div id="lvl-num">1</div><div id="lvl-bar"><div id="lvl-fill"></div></div></div>
+    <div class="pill cur" data-act="store-coins"><img class="ic" data-icon="coin"><span id="coins">0</span></div>
+    <div class="pill cur" data-act="store-gems"><img class="ic" data-icon="gem"><span id="gems">0</span></div>
+    <div class="pill cur hidden" id="evpill" data-act="events"><img class="ic" data-icon="eventcur"><span id="evcur">0</span></div>
+  </div>
+  <div id="quests"></div>
+  <div id="hud-bottom">
+    <button class="big round" id="btn-menu" data-act="menu"><img class="ic" data-icon="menu"><span>Menu</span></button>
+    <button class="big round" id="btn-jobs" data-act="jobs"><img class="ic" data-icon="people"><span>Jobs</span><b class="badge hidden" id="idlecount">0</b></button>
+    <button class="big round primary" id="btn-build" data-act="build"><img class="ic" data-icon="build"><span>Build</span></button>
+  </div>
+  <div id="news" data-act="news"><img class="ic" data-icon="news"><div id="news-text"></div></div>
+  <div id="modebar" class="hidden"></div>
+  <div id="pointer" class="hidden"></div>
+  <div id="toasts"></div>
+  <div id="modal-back" class="hidden"><div id="modal"></div></div>
+  <div id="dialog" class="hidden"></div>
+</div>
+<div id="loading"><div class="ld-title">Puddlecombe</div><div class="ld-sub">Warming up the gravy...</div></div>
+<input type="file" id="file-in" accept=".json,application/json,text/plain" class="hidden">
+<script src="js/data_residents.js"></script>
+<script src="js/data_buildings.js"></script>
+<script src="js/data_events.js"></script>
+<script src="js/data_quests.js"></script>
+<script src="js/art.js"></script>
+<script src="js/art_events.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/world.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/main.js"></script>
+<script>
+if('serviceWorker' in navigator && (location.protocol==='https:'||location.hostname==='localhost')){ navigator.serviceWorker.register('sw.js').catch(function(){}); }
+if(navigator.storage && navigator.storage.persist && location.protocol==='https:'){ navigator.storage.persist().catch(function(){}); }
+</script>
+</body>
+</html>

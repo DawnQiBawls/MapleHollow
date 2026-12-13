@@ -1,0 +1,1 @@
+{ "name":"Puddlecombe", "short_name":"Puddlecombe", "start_url":"index.html", "display":"fullscreen", "orientation":"landscape", "background_color":"#2e86c1", "theme_color":"#2e86c1", "icons":[{"src":"icon.png","sizes":"192x192","type":"image/png"}] }
