@@ -95,3 +95,12 @@ button{ font:inherit; color:inherit; cursor:pointer; border:none; }
 @media (max-height:360px){ #ui{ font-size:calc(13px * var(--ts)); } }
 .card.hint{ border-color:#f39c12; box-shadow:0 0 0 4px #f9e79f; animation:pulse 1.2s infinite; }
 #ui.placing #hud-bottom, #ui.placing #news, #ui.placing #quests{ display:none; }
+
+.big.collect{ background:linear-gradient(#abebc6,#28b463); }
+.big.collect span{ font-size:.75em; }
+.allbox{ background:#fef9e7; border:3px solid #f5cba7; border-radius:.9em; padding:.6em; margin-bottom:.7em; }
+.allrow{ display:flex; flex-wrap:wrap; gap:.5em; margin:.4em 0 .6em; }
+.allrow .btn{ flex:1 1 8em; min-height:3.4em; line-height:1.15; }
+.allrow .btn small{ font-weight:600; opacity:.9; }
+.allbtn{ width:100%; min-height:3.2em; margin-bottom:.6em; justify-content:center; }
+.btn.purple{ background:linear-gradient(#d2b4de,#8e44ad); color:#fff; }
